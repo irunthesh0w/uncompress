@@ -8,8 +8,8 @@
 AI compresses information. Uncompress restores the reasoning.
 
 [![下载 v1.1.0](https://img.shields.io/badge/download-v1.1.0-24579A)](https://github.com/ninthmoon19/uncompress/releases/latest/download/uncompress.zip)
-[![锚定写作](https://img.shields.io/badge/Unpacked-Writing-98466B)](#锚定写作)
-[![锚定学习](https://img.shields.io/badge/Unpacked-Learning-126070)](#锚定学习)
+[![锚定写作](https://img.shields.io/badge/Uncompress-Writing-98466B)](#锚定写作)
+[![锚定学习](https://img.shields.io/badge/Uncompress-Learning-126070)](#锚定学习)
 
 </div>
 
@@ -37,7 +37,7 @@ Uncompress 用**认知锚定（Cognitive Anchoring）**把你熟悉的事物和�
 
 ### 锚定写作
 
-**Unpacked Writing**
+**Uncompress Writing**
 
 > 用 $uncompress 把上面那句关于公共牧场的话改写成村民开会时能直接讲的话。请保留过度放牧发生的条件。
 
@@ -45,7 +45,7 @@ Uncompress 用**认知锚定（Cognitive Anchoring）**把你熟悉的事物和�
 
 ### 锚定学习
 
-**Unpacked Learning**
+**Uncompress Learning**
 
 > 用 $uncompress 帮我弄懂，明明牧草快不够了，为什么一家人还会想多养一头牛？请一次只问一个问题，看看我的推理哪里有遗漏。
 

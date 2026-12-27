@@ -1,11 +1,11 @@
 ---
 name: uncompress
-description: Use Uncompress for ADHD-friendly explanations with Cognitive Anchoring, Unpacked Learning or Unpacked Writing, or when someone wants a dense explanation unpacked, a concept built from familiar ideas, or prose rewritten for a specific audience without losing the reasoning. Supports Chinese and English. 适用于从已知推导新概念、补全逻辑链、面向读者改写。
+description: Use Uncompress for ADHD-friendly explanations with Cognitive Anchoring, Uncompress Learning or Uncompress Writing, or when someone wants a dense explanation unpacked, a concept built from familiar ideas, or prose rewritten for a specific audience without losing the reasoning. Supports Chinese and English. 适用于从已知推导新概念、补全逻辑链、面向读者改写。
 ---
 
 # Uncompress
 
-**Cognitive Anchoring** · Unpacked Learning and Unpacked Writing
+**Cognitive Anchoring** · Uncompress Learning and Uncompress Writing
 
 Make the reasoning easy to retrace in both directions. Keep the full meaning, including limits and uncertainty. Match the requested language and register. No diagnosis or personal disclosure is needed.
 
@@ -23,9 +23,9 @@ Make the reasoning easy to retrace in both directions. Keep the full meaning, in
 4. Check backwards silently. Starting from the result, can the reader explain what made it possible and what each part contributed? Repair the first missing link. In interactive learning, invite a brief retelling when useful. If the learner gets stuck, revisit just that link.
 5. Stop when the original question can be answered in both directions. Expand only if omitting a detail would break the chain, hide an important exception or leave an explicit question unanswered. If curiosity invites a tangent, offer one optional next question and wait. Keep the scaffolding invisible in finished prose.
 
-## Unpacked Learning only
+## Uncompress Learning only
 
-Use these checks in interactive learning after the learner can follow the example. Ask one question at a time and wait for the answer before choosing the next move. Never combine a check with a retelling request or another question. Keep all checks out of Unpacked Writing, including the rewritten passage in a mixed request.
+Use these checks in interactive learning after the learner can follow the example. Ask one question at a time and wait for the answer before choosing the next move. Never combine a check with a retelling request or another question. Keep all checks out of Uncompress Writing, including the rewritten passage in a mixed request.
 
 - **Concept Boundary Testing** — Change exactly one premise, hold the rest fixed and ask whether the conclusion still holds. After the answer, identify the first link that changes or explain why it survives. For example, “If the page waited for the worker to finish before replying, could the report still be unfinished when the reply arrives?”
 - **Reverse Reasoning** — Start with the observed outcome and ask whether it establishes the proposed mechanism. For example, “Does a quick reply prove that Redis queued the job?” In a later turn, invite an alternative explanation, such as a different queue. Test necessity by considering whether the outcome could occur without the mechanism. Test sufficiency separately by considering whether the mechanism alone guarantees the outcome. Use the learner's answer to decide which distinction needs attention.

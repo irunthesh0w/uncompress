@@ -1,0 +1,4 @@
+interface:
+  display_name: "Anchoring"
+  short_description: "Explain or rewrite ideas from familiar starting points"
+  default_prompt: "Use $anchoring to connect this idea to what the reader already knows."

@@ -1,9 +1,11 @@
 ---
-name: anchoring
-description: Use for ADHD Friendly Anchoring, anchored learning or writing, or when someone wants a dense explanation unpacked, a concept built from familiar ideas, or prose rewritten for a specific audience without losing the reasoning. Supports Chinese and English. 适用于从已知推导新概念、补全逻辑链、面向读者改写。 
+name: uncompress
+description: Use Uncompress for ADHD-friendly explanations with Cognitive Anchoring, Anchored Learning or Anchored Writing, or when someone wants a dense explanation unpacked, a concept built from familiar ideas, or prose rewritten for a specific audience without losing the reasoning. Supports Chinese and English. 适用于从已知推导新概念、补全逻辑链、面向读者改写。
 ---
 
-# Anchoring
+# Uncompress
+
+**Cognitive Anchoring** · Anchored Learning and Anchored Writing
 
 Make the reasoning easy to retrace in both directions. Keep the full meaning, including limits and uncertainty. Match the requested language and register. No diagnosis or personal disclosure is needed.
 

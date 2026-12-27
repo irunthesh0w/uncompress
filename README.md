@@ -1,5 +1,6 @@
-<h1 align="center">Anchoring</h1>
-<p align="center">Explain the step your reader is missing.</p>
+<h1 align="center">Uncompress</h1>
+<p align="center"><strong>AI compresses information. Uncompress restores the reasoning.</strong><br>
+AI 压缩了信息，Uncompress 还原了推理过程。</p>
 
 **Before**
 
@@ -17,17 +18,19 @@ The incentive stays the same. With enough grass, the herd can grow without deple
 
 ## Quick start
 
-[Download the skill ZIP](https://github.com/ninthmoon19/anchoring/releases/latest/download/anchoring.zip) and import it in a skill manager, or unpack the `anchoring` folder into your agent’s skills directory. You can also paste [SKILL.md](SKILL.md) into a chat and try either prompt below.
+Uncompress uses **Cognitive Anchoring**. Start with something familiar, then reconstruct each step that connects it to the conclusion. Choose Anchored Writing for a finished passage or Anchored Learning for an interactive explanation.
+
+[Download the skill ZIP](https://github.com/ninthmoon19/uncompress/releases/latest/download/uncompress.zip) and import it in a skill manager, or unpack the `uncompress` folder into your agent’s skills directory. You can also paste [SKILL.md](SKILL.md) into a chat and try either prompt below.
 
 ### Anchored Writing
 
-> Use $anchoring to rewrite the sentence above for a village meeting. Keep the condition that makes overuse possible.
+> Use $uncompress to rewrite the sentence above for a village meeting. Keep the condition that makes overuse possible.
 
 Start with what the audience knows. Return the finished passage directly, keeping the author’s voice and qualifications.
 
 ### Anchored Learning
 
-> Use $anchoring to help me understand why a family might add a cow even when the pasture is running out. Test my reasoning one question at a time.
+> Use $uncompress to help me understand why a family might add a cow even when the pasture is running out. Test my reasoning one question at a time.
 
 Follow one example from a familiar decision to its consequences. **Concept Boundary Testing** changes one premise, as in the grass example above. **Reverse Reasoning** starts at the other end.
 

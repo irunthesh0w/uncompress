@@ -39,3 +39,31 @@ Follow one example from a familiar decision to its consequences. **Concept Bound
 A drought could also explain the bare ground. Adding cows may be unnecessary for that outcome, and abundant grass shows why adding cows alone may be insufficient. In a lesson, the agent waits for each answer before probing the next step.
 
 Both modes work in English and Chinese.
+
+## References
+
+These sources give context for the design. None of the studies evaluated Uncompress.
+
+### Technical writing standard
+
+Aerospace, Security and Defence Industries Association of Europe. (2025). *Simplified Technical English: Standard for technical documentation* (ASD-STE100, Issue 9). <https://www.asd-ste100.org/assets/files/ASD-STE100_ISSUE9.pdf>
+
+> Anchored Writing uses consistent terms for the same actor or action. Uncompress makes no claim of compliance with ASD-STE100.
+
+### Related research
+
+Chi, M. T. H., De Leeuw, N., Chiu, M.-H., & Lavancher, C. (1994). Eliciting self-explanations improves understanding. *Cognitive Science, 18*(3), 439–477. <https://doi.org/10.1016/0364-0213(94)90016-7>
+
+> Anchored Learning invites learners to explain a missing step in their own words.
+
+McNamara, D. S., Kintsch, E., Songer, N. B., & Kintsch, W. (1996). Are good texts always better? Interactions of text coherence, background knowledge, and levels of understanding in learning from text. *Cognition and Instruction, 14*(1), 1–43. <https://doi.org/10.1207/s1532690xci1401_1>
+
+> Both modes use the reader’s prior knowledge to decide which connections to spell out.
+
+Parks, K. M. A., Moreau, C. N., Hannah, K. E., Brainin, L., & Joanisse, M. F. (2022). The task matters: A scoping review on reading comprehension abilities in ADHD. *Journal of Attention Disorders, 26*(10), 1304–1324. <https://doi.org/10.1177/10870547211068047>
+
+> This [review](https://pubmed.ncbi.nlm.nih.gov/34961391/) provides context for how reading tasks differ in their demands on readers with ADHD.
+
+Schwartz, D. L., & Bransford, J. D. (1998). A time for telling. *Cognition and Instruction, 16*(4), 475–522. <https://doi.org/10.1207/s1532690xci1604_4>
+
+> The [paper’s contrasting cases](https://www.wright.edu/sites/www.wright.edu/files/uploads/2017/Feb/event/Schwartz_Bransford_1998_TimeForTelling.pdf) illustrate the idea behind comparing two pastures that differ only in how fast the grass grows.

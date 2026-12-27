@@ -1,6 +1,15 @@
-<h1 align="center">Uncompress</h1>
-<p align="center"><strong>AI compresses information. Uncompress restores the reasoning.</strong><br>
-AI 压缩了信息，Uncompress 还原了推理过程。</p>
+<div align="center">
+
+# Uncompress
+
+**AI compresses information. Uncompress restores the reasoning.**<br>
+AI 压缩了信息，Uncompress 还原了推理过程。
+
+[![Download v1.1.0](https://img.shields.io/badge/download-v1.1.0-24579A)](https://github.com/ninthmoon19/uncompress/releases/latest/download/uncompress.zip)
+[![Anchored Writing](https://img.shields.io/badge/Anchored-Writing-98466B)](#anchored-writing)
+[![Anchored Learning](https://img.shields.io/badge/Anchored-Learning-126070)](#anchored-learning)
+
+</div>
 
 **Before**
 
@@ -10,11 +19,13 @@ AI 压缩了信息，Uncompress 还原了推理过程。</p>
 
 > Ten households share a pasture. If one family adds a cow, that family gets all the extra milk. But the cow eats grass that all ten households depend on. Each family has the same reason to add a cow. If the herd eats grass faster than it grows back, everyone ends up with less feed.
 
-**Change one premise**
+<div align="center">
 
-> Suppose grass grows back faster than even the larger herd can eat it. Will the pasture still be depleted?
+**[Quick start](#quick-start)** · [Research note](#research-note) · [References](#references)
 
-The incentive stays the same. With enough grass, the herd can grow without depleting the pasture.
+</div>
+
+---
 
 ## Quick start
 
@@ -32,13 +43,57 @@ Start with what the audience knows. Return the finished passage directly, keepin
 
 > Use $uncompress to help me understand why a family might add a cow even when the pasture is running out. Test my reasoning one question at a time.
 
-Follow one example from a familiar decision to its consequences. **Concept Boundary Testing** changes one premise, as in the grass example above. **Reverse Reasoning** starts at the other end.
+Follow one example from a familiar decision to its consequences. **Concept Boundary Testing** changes one premise, as in the pasture example. **Reverse Reasoning** starts at the other end.
+
+**Change one premise**
+
+> Suppose grass grows back faster than even the larger herd can eat it. Will the pasture still be depleted?
+
+<details>
+<summary><b>Check the boundary</b></summary>
+
+The incentive stays the same. With enough grass, the herd can grow without depleting the pasture.
+
+</details>
+
+**Reason backwards**
 
 > The pasture is bare. Does that prove the families added more cows?
 
+<details>
+<summary><b>Check the inference</b></summary>
+
 A drought could also explain the bare ground. Adding cows may be unnecessary for that outcome, and abundant grass shows why adding cows alone may be insufficient. In a lesson, the agent waits for each answer before probing the next step.
 
+</details>
+
 Both modes work in English and Chinese.
+
+---
+
+## Research note
+
+**Research question.** When an explanation skips a causal step, does restoring it help readers apply the idea to a new case? In the pasture example, the key step is that the family gets all the extra milk while every household bears part of the cost.
+
+### Related evidence
+
+Readers bring different background knowledge to the same text, which can change how much they benefit from explicit connections (McNamara et al., 1996). Uncompress starts with a familiar example and fills in the link a particular reader might miss.
+
+Anchored Learning then asks the learner to explain the link in their own words (Chi et al., 1994). Changing only the grass growth rate creates a contrast that draws attention to the condition for depletion (Schwartz & Bransford, 1998). Reading comprehension also varies with task demands in ADHD research (Parks et al., 2022), so the proposed test separates recall from application.
+
+### Proposed test
+
+**Status: Study proposal. No data have been collected.**
+
+1. Check prior knowledge, then randomly assign readers to two versions of the same passage. Match length and vocabulary. Only one version spells out who gets the benefit and who shares the cost.
+2. Ask both groups to recall the pasture example. Then give them a new case involving households pumping water from a shared well.
+3. Score transfer separately from recall. Before seeing group assignments, reviewers award one point each for identifying the private benefit, the shared cost and the condition under which pumping exceeds replenishment.
+
+**Prediction.** Readers who see the missing link will earn higher transfer scores. Similar scores across groups would weaken that prediction.
+
+**Limits.** One short passage cannot establish long-term learning or an ADHD-specific benefit. This comparison isolates the rewrite. The value of interactive questioning would need a separate test.
+
+---
 
 ## References
 

@@ -2,6 +2,8 @@
 
 # Uncompress
 
+**English** · [简体中文](README.zh-CN.md)
+
 **AI compresses information. Uncompress restores the reasoning.**<br>
 AI 压缩了信息，Uncompress 还原了推理过程。
 

@@ -31,7 +31,7 @@ AI 压缩了信息，Uncompress 还原了推理过程。
 
 ## Quick start
 
-Uncompress uses **Cognitive Anchoring**. Start with something familiar, then reconstruct each step that connects it to the conclusion. Choose Uncompress Writing for a finished passage or Uncompress Learning for an interactive explanation.
+Start with something familiar, then reconstruct each step that connects it to the conclusion. Choose Uncompress Writing for a finished passage or Uncompress Learning for an interactive explanation.
 
 [Download the skill ZIP](https://github.com/ninthmoon19/uncompress/releases/latest/download/uncompress.zip) and import it in a skill manager, or unpack the `uncompress` folder into your agent’s skills directory. You can also paste [SKILL.md](SKILL.md) into a chat and try either prompt below.
 

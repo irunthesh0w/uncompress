@@ -1,4 +1,4 @@
 interface:
   display_name: "Uncompress"
-  short_description: "Restore missing reasoning with Cognitive Anchoring"
+  short_description: "Restore missing reasoning"
   default_prompt: "Use $uncompress to connect this idea to what the reader already knows."

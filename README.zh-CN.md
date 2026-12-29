@@ -8,8 +8,8 @@
 AI compresses information. Uncompress restores the reasoning.
 
 [![下载 v1.1.0](https://img.shields.io/badge/download-v1.1.0-24579A)](https://github.com/ninthmoon19/uncompress/releases/latest/download/uncompress.zip)
-[![锚定写作](https://img.shields.io/badge/Uncompress-Writing-98466B)](#锚定写作)
-[![锚定学习](https://img.shields.io/badge/Uncompress-Learning-126070)](#锚定学习)
+[![Uncompress Writing](https://img.shields.io/badge/Uncompress-Writing-98466B)](#uncompress-writing)
+[![Uncompress Learning](https://img.shields.io/badge/Uncompress-Learning-126070)](#uncompress-learning)
 
 </div>
 
@@ -31,21 +31,17 @@ AI compresses information. Uncompress restores the reasoning.
 
 ## 快速上手
 
-Uncompress 用**认知锚定（Cognitive Anchoring）**把你熟悉的事物和结论连起来，补上中间略过的推理。想直接拿到改好的文字，选「锚定写作」。想弄懂其中的道理，选「锚定学习」。
+Uncompress 把你熟悉的事物和结论连起来，补上中间略过的推理。想直接拿到改好的文字，选「Uncompress Writing」。想弄懂其中的道理，选「Uncompress Learning」。
 
 [下载技能 ZIP 安装包](https://github.com/ninthmoon19/uncompress/releases/latest/download/uncompress.zip)，在技能管理器中导入，或将解压后的 `uncompress` 文件夹放进智能体的技能目录。也可以把 [SKILL.md](SKILL.md) 的内容粘贴到对话中，再试试下面任意一条指令。
 
-### 锚定写作
-
-**Uncompress Writing**
+### Uncompress Writing
 
 > 用 $uncompress 把上面那句关于公共牧场的话改写成村民开会时能直接讲的话。请保留过度放牧发生的条件。
 
 从听众已经知道的事讲起，直接给出成稿，保留作者的语气和原文对结论的限定。
 
-### 锚定学习
-
-**Uncompress Learning**
+### Uncompress Learning
 
 > 用 $uncompress 帮我弄懂，明明牧草快不够了，为什么一家人还会想多养一头牛？请一次只问一个问题，看看我的推理哪里有遗漏。
 
@@ -87,7 +83,7 @@ Uncompress 用**认知锚定（Cognitive Anchoring）**把你熟悉的事物和�
 
 读者的背景知识不同，把文中的逻辑关系说清楚，对他们的帮助也可能不同（McNamara et al., 1996）。因此，Uncompress 从读者熟悉的例子出发，补上这位读者可能没看出来的联系。
 
-锚定学习会请学习者用自己的话解释这层联系（Chi et al., 1994）。把两种情况放在一起，只改变草的生长速度，就更容易看出牧草在什么条件下才会耗尽（Schwartz & Bransford, 1998）。有关 ADHD 的研究也发现，阅读理解表现会随任务要求而变化（Parks et al., 2022）。因此，下面的方案把复述和迁移应用分开考察。
+Uncompress Learning 会请学习者用自己的话解释这层联系（Chi et al., 1994）。把两种情况放在一起，只改变草的生长速度，就更容易看出牧草在什么条件下才会耗尽（Schwartz & Bransford, 1998）。有关 ADHD 的研究也发现，阅读理解表现会随任务要求而变化（Parks et al., 2022）。因此，下面的方案把复述和迁移应用分开考察。
 
 ### 拟议检验
 
@@ -111,13 +107,13 @@ Uncompress 用**认知锚定（Cognitive Anchoring）**把你熟悉的事物和�
 
 Aerospace, Security and Defence Industries Association of Europe. (2025). *Simplified Technical English: Standard for technical documentation* (ASD-STE100, Issue 9). <https://www.asd-ste100.org/assets/files/ASD-STE100_ISSUE9.pdf>
 
-> 锚定写作对同一主体或动作使用一致的术语。Uncompress 不宣称符合 ASD-STE100 标准。
+> Uncompress Writing 对同一主体或动作使用一致的术语。Uncompress 不宣称符合 ASD-STE100 标准。
 
 ### 相关研究
 
 Chi, M. T. H., De Leeuw, N., Chiu, M.-H., & Lavancher, C. (1994). Eliciting self-explanations improves understanding. *Cognitive Science, 18*(3), 439–477. <https://doi.org/10.1016/0364-0213(94)90016-7>
 
-> 锚定学习鼓励学习者用自己的话解释省略的步骤。
+> Uncompress Learning 鼓励学习者用自己的话解释省略的步骤。
 
 McNamara, D. S., Kintsch, E., Songer, N. B., & Kintsch, W. (1996). Are good texts always better? Interactions of text coherence, background knowledge, and levels of understanding in learning from text. *Cognition and Instruction, 14*(1), 1–43. <https://doi.org/10.1207/s1532690xci1401_1>
 

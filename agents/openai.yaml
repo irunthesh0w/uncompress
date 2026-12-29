@@ -1,4 +1,4 @@
 interface:
-  display_name: "Uncompress"
+  display_name: "Uncompressed"
   short_description: "Restore missing reasoning"
-  default_prompt: "Use $uncompress to connect this idea to what the reader already knows."
+  default_prompt: "Use $uncompressed to connect this idea to what the reader already knows."

@@ -7,7 +7,7 @@
 **AI compresses information. Uncompressed restores the reasoning.**<br>
 AI 压缩了信息，Uncompressed 还原了推理过程。
 
-[![Download v1.1.0](https://img.shields.io/badge/download-v1.1.0-24579A)](https://github.com/ninthmoon19/uncompress/releases/latest/download/uncompress.zip)
+[![Download v1.1.0](https://img.shields.io/badge/download-v1.1.0-24579A)](https://github.com/irunthesh0w/uncompressed/releases/latest/download/uncompress.zip)
 [![Uncompressed Writing](https://img.shields.io/badge/Uncompressed-Writing-98466B)](#uncompressed-writing)
 [![Uncompressed Learning](https://img.shields.io/badge/Uncompressed-Learning-126070)](#uncompressed-learning)
 
@@ -33,7 +33,7 @@ AI 压缩了信息，Uncompressed 还原了推理过程。
 
 Start with something familiar, then reconstruct each step that connects it to the conclusion. Choose Uncompressed Writing for a finished passage or Uncompressed Learning for an interactive explanation.
 
-[Download the skill ZIP](https://github.com/ninthmoon19/uncompress/releases/latest/download/uncompress.zip) and import it in a skill manager, or unpack the `uncompress` folder into your agent’s skills directory. You can also paste [SKILL.md](SKILL.md) into a chat and try either prompt below.
+[Download the skill ZIP](https://github.com/irunthesh0w/uncompressed/releases/latest/download/uncompress.zip) and import it in a skill manager, or unpack the `uncompress` folder into your agent’s skills directory. You can also paste [SKILL.md](SKILL.md) into a chat and try either prompt below.
 
 ### Uncompressed Writing
 

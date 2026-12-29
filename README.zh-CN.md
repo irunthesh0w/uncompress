@@ -7,7 +7,7 @@
 **AI 压缩了信息，Uncompressed 还原了推理过程。**<br>
 AI compresses information. Uncompressed restores the reasoning.
 
-[![下载 v1.1.0](https://img.shields.io/badge/download-v1.1.0-24579A)](https://github.com/ninthmoon19/uncompress/releases/latest/download/uncompress.zip)
+[![下载 v1.1.0](https://img.shields.io/badge/download-v1.1.0-24579A)](https://github.com/irunthesh0w/uncompressed/releases/latest/download/uncompress.zip)
 [![Uncompressed Writing](https://img.shields.io/badge/Uncompressed-Writing-98466B)](#uncompressed-writing)
 [![Uncompressed Learning](https://img.shields.io/badge/Uncompressed-Learning-126070)](#uncompressed-learning)
 
@@ -33,7 +33,7 @@ AI compresses information. Uncompressed restores the reasoning.
 
 Uncompressed 把你熟悉的事物和结论连起来，补上中间略过的推理。想直接拿到改好的文字，选「Uncompressed Writing」。想弄懂其中的道理，选「Uncompressed Learning」。
 
-[下载技能 ZIP 安装包](https://github.com/ninthmoon19/uncompress/releases/latest/download/uncompress.zip)，在技能管理器中导入，或将解压后的 `uncompress` 文件夹放进智能体的技能目录。也可以把 [SKILL.md](SKILL.md) 的内容粘贴到对话中，再试试下面任意一条指令。
+[下载技能 ZIP 安装包](https://github.com/irunthesh0w/uncompressed/releases/latest/download/uncompress.zip)，在技能管理器中导入，或将解压后的 `uncompress` 文件夹放进智能体的技能目录。也可以把 [SKILL.md](SKILL.md) 的内容粘贴到对话中，再试试下面任意一条指令。
 
 ### Uncompressed Writing
 
